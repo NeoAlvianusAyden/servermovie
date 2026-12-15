@@ -5,7 +5,8 @@
     "release_year": 2002,
     "genre": "Crime Comedy",
     "director": "Steven Spielberg",
-    "rating": 8.8
+    "rating": 8.8,
+    "synopsis": "Frank Abagnale Jr., remaja yang kabur dari rumah, menyamar sebagai pilot, dokter, dan pengacara sambil memalsukan cek bernilai jutaan dolar. Agen FBI Carl Hanratty terus memburunya, dan kejar-kejaran mereka perlahan berubah menjadi hubungan yang tak terduga."
   },
   {
     "id": 2,
@@ -13,7 +14,8 @@
     "release_year": 2003,
     "genre": "Animation",
     "director": "Andrew Stanton",
-    "rating": 9.2
+    "rating": 9.2,
+    "synopsis": "Marlin, ikan badut yang sangat protektif, kehilangan putranya, Nemo, yang ditangkap penyelam dan dibawa ke akuarium di Sydney. Bersama Dory yang pelupa, Marlin menyeberangi lautan luas dan belajar mempercayai anaknya."
   },
   {
     "id": 3,
@@ -21,7 +23,8 @@
     "release_year": 1994,
     "genre": "Drama",
     "director": "Frank Darabont",
-    "rating": 9.3
+    "rating": 9.3,
+    "synopsis": "Andy Dufresne, bankir yang dihukum seumur hidup atas pembunuhan yang ia sangkal, menjalani hari-hari keras di penjara Shawshank. Persahabatannya dengan Red dan harapan yang tak pernah padam membawanya pada rencana besar selama bertahun-tahun."
   },
   {
     "id": 4,
@@ -29,7 +32,8 @@
     "release_year": 2003,
     "genre": "Sport",
     "director": "Mmah ira",
-    "rating": 7.0
+    "rating": 7,
+    "synopsis": "Sinopsis belum tersedia."
   },
   {
     "id": 5,
@@ -37,7 +41,8 @@
     "release_year": 2016,
     "genre": "Musical Romance Drama Comedy",
     "director": "Damien Chazelle",
-    "rating": 8.0
+    "rating": 8,
+    "synopsis": "Mia, calon aktris, dan Sebastian, pianis jazz, bertemu di Los Angeles dan jatuh cinta sambil mengejar mimpi masing-masing. Ketika kesuksesan mulai datang, mereka harus memilih antara cinta dan ambisi."
   },
   {
     "id": 6,
@@ -45,7 +50,8 @@
     "release_year": 2009,
     "genre": "Romantic Comedy Drama",
     "director": "Marc Webb",
-    "rating": 7.6
+    "rating": 7.6,
+    "synopsis": "Tom, penulis kartu ucapan, yakin telah menemukan cinta sejatinya pada Summer, rekan kerja yang tidak percaya pada hubungan serius. Kisah 500 hari mereka diceritakan secara acak, dari awal yang manis hingga akhir yang pahit."
   },
   {
     "id": 7,
@@ -53,6 +59,7 @@
     "release_year": 2014,
     "genre": "Biography Drama Thriller History",
     "director": "Morten Tyldum",
-    "rating": 8.0
+    "rating": 8,
+    "synopsis": "Saat Perang Dunia II, matematikawan Alan Turing memimpin tim rahasia Inggris untuk memecahkan kode mesin Enigma milik Jerman. Di balik keberhasilannya, Turing menyimpan rahasia pribadi yang kelak mengubah hidupnya."
   }
 ]
