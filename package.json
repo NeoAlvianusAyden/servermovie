@@ -1,0 +1,21 @@
+{
+  "name": "api-movielist",
+  "version": "1.0.0",
+  "description": "API MovieList untuk aplikasi Ionic (deploy ke Deplexo)",
+  "type": "commonjs",
+  "main": "index.js",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^5.3.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}

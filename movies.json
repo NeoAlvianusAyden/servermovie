@@ -1,0 +1,58 @@
+[
+  {
+    "id": 1,
+    "title": "Catch Me If You Can",
+    "release_year": 2002,
+    "genre": "Crime Comedy",
+    "director": "Steven Spielberg",
+    "rating": 8.8
+  },
+  {
+    "id": 2,
+    "title": "Finding Nemo",
+    "release_year": 2003,
+    "genre": "Animation",
+    "director": "Andrew Stanton",
+    "rating": 9.2
+  },
+  {
+    "id": 3,
+    "title": "The Shawshank Redemption",
+    "release_year": 1994,
+    "genre": "Drama",
+    "director": "Frank Darabont",
+    "rating": 9.3
+  },
+  {
+    "id": 4,
+    "title": "Madun",
+    "release_year": 2003,
+    "genre": "Sport",
+    "director": "Mmah ira",
+    "rating": 7.0
+  },
+  {
+    "id": 5,
+    "title": "La La Land",
+    "release_year": 2016,
+    "genre": "Musical Romance Drama Comedy",
+    "director": "Damien Chazelle",
+    "rating": 8.0
+  },
+  {
+    "id": 6,
+    "title": "500 Days of Summer",
+    "release_year": 2009,
+    "genre": "Romantic Comedy Drama",
+    "director": "Marc Webb",
+    "rating": 7.6
+  },
+  {
+    "id": 7,
+    "title": "The Imitation Game",
+    "release_year": 2014,
+    "genre": "Biography Drama Thriller History",
+    "director": "Morten Tyldum",
+    "rating": 8.0
+  }
+]
